@@ -1,0 +1,6 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "https://github.com/casperok90/DriveAspirin/releases/latest/download/DriveAspirin.apk",
+  "notes": "Кнопка «покажу в списке» сама находит предзаказ; точный заработок из Bolt и Uber."
+}
